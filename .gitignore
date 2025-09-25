@@ -1,0 +1,10 @@
+# 编译产物
+/target/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+.DS_Store
+
+# 运行时文件
+*.log
